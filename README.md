@@ -139,7 +139,7 @@ C++             ███████░░
 
 ### `🏅 Certifications`
 
-[![AWS Badge Holder](https://images.credly.com/size/110x110/images/9ef6f3f3-0fc3-4cb3-8550-8102eca4043d/image.png)](https://www.credly.com/badges/9ef6f3f3-0fc3-4cb3-8550-8102eca4043d)
+[![AWS Cloud Quest: Cloud Practitioner - Training Badge](https://www.credly.com/badges/9ef6f3f3-0fc3-4cb3-8550-8102eca4043d/linked_in_profile)]
 
 </div>
 
